@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0047/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 正宗心印後續聯芳
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X87/X87n1617.xml
+    old_id: X87n1617
+hash: sha256:57357d1b6cd422528e709e37e50d3ebc861f8a20a9fa1b062f8dc4d8bfc3c5f0

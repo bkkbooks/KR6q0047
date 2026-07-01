@@ -1,0 +1,758 @@
+canonical_identifier: bkk:krp/KR6q0047/X/v1
+canonical_location: https://kanripo.org/bkk/KR6q0047/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 正宗心印後續聯芳
+  identifiers:
+    krp: KR6q0047
+    cbeta: X87n1617
+    cbeta_old_id: X87n1617
+    authorityid: CA0004062
+    json_key: X1617
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X87/X87n1617.xml
+    old_id: X87n1617
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0047_000-X.yaml, hash: 'sha256:57357d1b6cd422528e709e37e50d3ebc861f8a20a9fa1b062f8dc4d8bfc3c5f0'}
+  - {seq: 1, filename: KR6q0047_001-X.yaml, hash: 'sha256:695ff535b5f3965ddd7aa5c5152ebc9c4ebec5c19744fc2156be1d294aa06d06'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0047_000-X.markers.yaml, hash: 'sha256:707dce875eafa2987faecbd32277c78655bef843549ebfa31389371b87ddab08'}
+  - {seq: 1, role: markers, filename: assets/KR6q0047_001-X.markers.yaml, hash: 'sha256:e7db17a78d068e718563533ade4b466efd34267c3b2bd69e563e90aeddead286'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 12208
+  label: 正宗心印後續聯芳
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 僧果增
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-2
+    span:
+    - body
+    - 177
+    - 177
+  label: 僧德圓
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-3
+    span:
+    - body
+    - 381
+    - 381
+  label: 僧果㵎
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-4
+    span:
+    - body
+    - 518
+    - 518
+  label: 僧德法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-5
+    span:
+    - body
+    - 661
+    - 661
+  label: 茲者圓暕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-6
+    span:
+    - body
+    - 784
+    - 784
+  label: 僧果延
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-7
+    span:
+    - body
+    - 955
+    - 955
+  label: 僧果㬕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-8
+    span:
+    - body
+    - 1133
+    - 1133
+  label: 僧明直
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-9
+    span:
+    - body
+    - 1244
+    - 1244
+  label: 僧德宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-10
+    span:
+    - body
+    - 1381
+    - 1381
+  label: 僧德光
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-11
+    span:
+    - body
+    - 1484
+    - 1484
+  label: 僧果通
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-12
+    span:
+    - body
+    - 1651
+    - 1651
+  label: 茲者普遇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-13
+    span:
+    - body
+    - 1784
+    - 1784
+  label: 僧果清
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-14
+    span:
+    - body
+    - 1925
+    - 1925
+  label: 僧果逵
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-15
+    span:
+    - body
+    - 2084
+    - 2084
+  label: 僧德鑑
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-16
+    span:
+    - body
+    - 2236
+    - 2236
+  label: 僧果聰
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-17
+    span:
+    - body
+    - 2362
+    - 2362
+  label: 僧圓壽
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-18
+    span:
+    - body
+    - 2510
+    - 2510
+  label: 僧果清
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-19
+    span:
+    - body
+    - 2820
+    - 2820
+  label: 僧果澄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-20
+    span:
+    - body
+    - 2990
+    - 2990
+  label: 士果融
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-21
+    span:
+    - body
+    - 3167
+    - 3167
+  label: 僧果滿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-22
+    span:
+    - body
+    - 3349
+    - 3349
+  label: 僧果現
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-23
+    span:
+    - body
+    - 3468
+    - 3468
+  label: 僧果潤
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-24
+    span:
+    - body
+    - 3644
+    - 3644
+  label: 僧果明
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-25
+    span:
+    - body
+    - 3783
+    - 3783
+  label: 僧圓淨
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-26
+    span:
+    - body
+    - 3920
+    - 3920
+  label: 僧正圓
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-27
+    span:
+    - body
+    - 4081
+    - 4081
+  label: 僧圓金
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-28
+    span:
+    - body
+    - 4215
+    - 4215
+  label: 居士正瀚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-29
+    span:
+    - body
+    - 4407
+    - 4407
+  label: 行者果提
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-30
+    span:
+    - body
+    - 4542
+    - 4542
+  label: 僧如果
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-31
+    span:
+    - body
+    - 4682
+    - 4682
+  label: 僧正瀛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-32
+    span:
+    - body
+    - 4825
+    - 4825
+  label: 僧圓滔
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-33
+    span:
+    - body
+    - 4996
+    - 4996
+  label: 僧真智
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-34
+    span:
+    - body
+    - 5169
+    - 5169
+  label: 茲者果濂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-35
+    span:
+    - body
+    - 5308
+    - 5308
+  label: 茲者正泌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-36
+    span:
+    - body
+    - 5420
+    - 5420
+  label: 茲者果鋕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-37
+    span:
+    - body
+    - 5588
+    - 5588
+  label: 僧正亨
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-38
+    span:
+    - body
+    - 5764
+    - 5764
+  label: 茲者圓澄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-39
+    span:
+    - body
+    - 5874
+    - 5874
+  label: 僧圓應
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-40
+    span:
+    - body
+    - 5999
+    - 5999
+  label: 僧圓現
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-41
+    span:
+    - body
+    - 6135
+    - 6135
+  label: 茲者果惠
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-42
+    span:
+    - body
+    - 6235
+    - 6235
+  label: 僧正志
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-43
+    span:
+    - body
+    - 6365
+    - 6365
+  label: 茲者正涺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-44
+    span:
+    - body
+    - 6529
+    - 6529
+  label: 僧明桂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-45
+    span:
+    - body
+    - 6721
+    - 6721
+  label: 茲者果鈞
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-46
+    span:
+    - body
+    - 6824
+    - 6824
+  label: 茲者果晍
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-47
+    span:
+    - body
+    - 7057
+    - 7057
+  label: 茲者果洙
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-48
+    span:
+    - body
+    - 7239
+    - 7239
+  label: 茲者果浩
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-49
+    span:
+    - body
+    - 7443
+    - 7443
+  label: 茲者果恩
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-50
+    span:
+    - body
+    - 7603
+    - 7603
+  label: 茲者正愖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-51
+    span:
+    - body
+    - 7834
+    - 7834
+  label: 僧真智
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-52
+    span:
+    - body
+    - 7981
+    - 7981
+  label: 茲者果元
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-53
+    span:
+    - body
+    - 8088
+    - 8088
+  label: 茲者正淑
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-54
+    span:
+    - body
+    - 8211
+    - 8211
+  label: 茲者果元
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-55
+    span:
+    - body
+    - 8371
+    - 8371
+  label: 茲者果澮
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-56
+    span:
+    - body
+    - 8551
+    - 8551
+  label: 僧仁槐
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-57
+    span:
+    - body
+    - 8682
+    - 8682
+  label: 茲者正明
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-58
+    span:
+    - body
+    - 8840
+    - 8840
+  label: 茲者果沼
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-59
+    span:
+    - body
+    - 9010
+    - 9010
+  label: 茲者果文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-60
+    span:
+    - body
+    - 9239
+    - 9239
+  label: 茲者正植
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-61
+    span:
+    - body
+    - 9410
+    - 9410
+  label: 茲者正檀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-62
+    span:
+    - body
+    - 9634
+    - 9634
+  label: 茲者正恕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-63
+    span:
+    - body
+    - 9798
+    - 9798
+  label: 茲者正鍉
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-64
+    span:
+    - body
+    - 10076
+    - 10076
+  label: 茲者正膛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-65
+    span:
+    - body
+    - 10318
+    - 10318
+  label: 茲者正鋮
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-66
+    span:
+    - body
+    - 10581
+    - 10581
+  label: 僧正泰
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-67
+    span:
+    - body
+    - 10862
+    - 10862
+  label: 茲者果騰
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-68
+    span:
+    - body
+    - 11089
+    - 11089
+  label: 茲者正恭
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-69
+    span:
+    - body
+    - 11335
+    - 11335
+  label: 茲者正愈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-70
+    span:
+    - body
+    - 11561
+    - 11561
+  label: 茲者果暘
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-71
+    span:
+    - body
+    - 11779
+    - 11779
+  label: 茲者果津
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0047_X_001-mulu-72
+    span:
+    - body
+    - 12008
+    - 12008
+  label: 茲者正鏡
+  type: mulu
+  level: 1
+hash: sha256:5df227a39e87cacc06b776063a899797c5045b4deca16553ca4306aacbd8ff0b

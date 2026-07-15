@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0047/v1
 canonical_location: https://kanripo.org/bkk/KR6q0047/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 正宗心印後續聯芳
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0047_000.yaml, hash: 'sha256:57357d1b6cd422528e709e37e50d3ebc861f8a20a9fa1b062f8dc4d8bfc3c5f0'}
-  - {seq: 1, filename: KR6q0047_001.yaml, hash: 'sha256:695ff535b5f3965ddd7aa5c5152ebc9c4ebec5c19744fc2156be1d294aa06d06'}
+  - {seq: 1, filename: KR6q0047_001.yaml, hash: 'sha256:8b9d389eca40e2dcdb350cb219501270fd22620bb1317ea4cd092821e049416b'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6q0047_000.markers.yaml, hash: 'sha256:1443cfed64494cdeabe76e77b7358c2ed8b0c5eb54588d2c42a378b660465037'}
-  - {seq: 1, role: markers, filename: assets/KR6q0047_001.markers.yaml, hash: 'sha256:1df4769ab5b6be95239fa538abab0ffa46ed545f89fe30f8f8522ddab598426d'}
+  - {seq: 1, role: markers, filename: assets/KR6q0047_001.markers.yaml, hash: 'sha256:73f03fef567a666bf828f73677a6cec3c603e6859a98cf877d8cfc3b22492a64'}
 table_of_contents:
 - ref:
     seq: 1
@@ -757,4 +757,7 @@ table_of_contents:
   label: 茲者正鏡
   type: mulu
   level: 1
-hash: sha256:b1f63df2242a5a79dc45527ea807e96b702a6e597b25ee2ceff9445ddcd27dda
+hash: sha256:2e8cc38e82e3113ffc38ec43f1296d310f88d99d923f079e0ada62db015a902d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
